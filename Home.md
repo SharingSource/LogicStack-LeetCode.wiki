@@ -2,4 +2,4 @@
 
 可点击右方的目录打开任意 Tag 🤣
 
-![](https://s1.ax1x.com/2023/06/25/pCN6HOJ.png)
+![](https://github.com/SharingSource/LogicStack-LeetCode/blob/main/QRCode/qr_code_promote.png)
