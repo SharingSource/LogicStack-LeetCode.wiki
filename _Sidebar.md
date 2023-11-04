@@ -25,6 +25,7 @@
    * [双向 BFS](https://github.com/SharingSource/LogicStack-LeetCode/wiki/图论-双向-BFS) 
    * [迭代加深](https://github.com/SharingSource/LogicStack-LeetCode/wiki/图论-迭代加深) 
    * [拓扑排序](https://github.com/SharingSource/LogicStack-LeetCode/wiki/图论-拓扑排序)  
+   * [基环森林](https://github.com/SharingSource/LogicStack-LeetCode/wiki/图论-基环森林)
    * [最短路](https://github.com/SharingSource/LogicStack-LeetCode/wiki/最短路)  
    * [最小生成树](https://github.com/SharingSource/LogicStack-LeetCode/wiki/最小生成树)   
    * [并查集](https://github.com/SharingSource/LogicStack-LeetCode/wiki/并查集)
